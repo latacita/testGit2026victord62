@@ -6,6 +6,8 @@
 
  Paso   Acción                       Notas
 ====== ============================ ================================
+(01)	nueva rama "DatosPersonales"
+(02) 	commit (rellenar datosPrueba.txt)
 (03)	checkout rama "master"
 (04)	nueva rama "Herramientas", me muevo a ella
 (05)	commit (crear y rellenar herramientas.txt)
