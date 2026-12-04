@@ -6,3 +6,18 @@
 
  Paso   Acción                       Notas
 ====== ============================ ================================
+(06)	stash (añadir asteriscos en herramientas.txt)
+(07)	checkout rama "master"
+(08)	push rama "DatosPersonales"
+
+	NOTA: la herramienta de interfaz git utilizada hace pull de las ramas 
+	automaticamente al hacer un push, aunque este no se solicitó en el
+	enunciado.
+
+respuesta al punto 13: lo que se pide es hacer dos fusiones. asumiendo que
+no se ha hecho pull de master hasta la fecha, la primera de ella podrá 
+hacerse por fast-forward, mientras que la segunda, al haber nuevos commit
+en la rama master que no había originalmente cuando se ramificó esta, 
+necesitará hacerse necesariamente por recursión.
+
+(09)	commit (actualizar bitacora.txt)
