@@ -1,11 +1,14 @@
 %%==================================================================%%
 %%                 Métodos de Desarrollo - Test de Git              %%
 %%==================================================================%%
-%% Alumno (Apellidos, Nombre):                                      %%
+%% Alumno (Apellidos, Nombre):  Descalzo Ferrer, Victor             %%
 %%==================================================================%%
 
  Paso   Acción                       Notas
 ====== ============================ ================================
+(03)	checkout rama "master"
+(04)	nueva rama "Herramientas", me muevo a ella
+(05)	commit (crear y rellenar herramientas.txt)
 (06)	stash (añadir asteriscos en herramientas.txt)
 (07)	checkout rama "master"
 (08)	push rama "DatosPersonales"
@@ -21,3 +24,6 @@ en la rama master que no había originalmente cuando se ramificó esta,
 necesitará hacerse necesariamente por recursión.
 
 (09)	commit (actualizar bitacora.txt)
+(10)	checkout rama "Herramientas"
+(11)	unstash (añadir asteriscos en herramientas.txt)
+(12)	commit (añadir asteriscos en herramientas.txt)
