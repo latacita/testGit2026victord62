@@ -29,3 +29,19 @@ necesitará hacerse necesariamente por recursión.
 (10)	checkout rama "Herramientas"
 (11)	unstash (añadir asteriscos en herramientas.txt)
 (12)	commit (añadir asteriscos en herramientas.txt)
+(13)	checkout rama "master"
+(14)	merge "Herramientas" con "master"
+	
+	NOTA: lo hice con --no-ff para cerciorarme, si bien no era necesario
+	puesto que hubiese sido recursiva igualmente. surge un conflicto en
+	el fichero bitacora.txt, el cual resuelvo con mi editor de texto y 
+	guardo, tras lo cual confirmo la fusión.
+	
+(15)	merge "DatosPersonales" con "master"
+
+	NOTA: lo hice con --no-ff para cerciorarme, si bien no era necesario
+	puesto que hubiese sido recursiva igualmente. surgen confictos con dos
+	ficheros bitacora.txt y datosPrueba.txt, los cuales resuelvo con mi 
+	editor de texto y guardo, tras lo cual confirmo la fusión.
+	
+(16)	commit (actualizar bitacora.txt)
