@@ -45,3 +45,10 @@ necesitará hacerse necesariamente por recursión.
 	editor de texto y guardo, tras lo cual confirmo la fusión.
 	
 (16)	commit (actualizar bitacora.txt)
+(17)	nueva etiqueta "FusionTerminada"
+(18)	push rama "master"
+(19)	push tag "FusionTerminada"
+
+	NOTA: utilicé el atajo git push --tags
+
+(20)	commit (actualizar bitacora.txt)
