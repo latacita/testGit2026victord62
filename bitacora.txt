@@ -9,3 +9,6 @@
 (03)	checkout rama "master"
 (04)	nueva rama "Herramientas", me muevo a ella
 (05)	commit (crear y rellenar herramientas.txt)
+(10)	checkout rama "Herramientas"
+(11)	unstash (añadir asteriscos en herramientas.txt)
+(12)	commit (añadir asteriscos en herramientas.txt)
